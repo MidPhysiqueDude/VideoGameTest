@@ -1,6 +1,5 @@
 import sys
 import os
-os.environ["SDL_VIDEODRIVER"] = os.environ.get("SDL_VIDEODRIVER", "x11")
 
 import pygame
 
